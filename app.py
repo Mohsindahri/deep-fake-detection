@@ -6,7 +6,7 @@ from PIL import Image, ImageOps
 from torchvision import transforms as T
 from torchvision.models import convnext_tiny
 
-MODEL_REPO = "YOUR_USERNAME/real-vs-ai-detector"   # change this
+MODEL_REPO = ""Mohsinnnnnnn/Real-vs-AI-detector""   # change this
 
 st.set_page_config(page_title="Real or AI?", page_icon="🔍", layout="centered")
 st.markdown("""<style>
